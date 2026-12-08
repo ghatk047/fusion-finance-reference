@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="googlebot" content="noindex,nofollow">
-<title>Design Decisions Register — NCLH Finance Process Map</title>
+<title>Design Decisions Register — Alpha Finance Process Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
@@ -12,7 +12,7 @@
 </head><body>
 <div class="shell">
 <nav class="side">
-<div class="brand"><a href="overview.html"><span>Oracle Fusion Cloud</span><b>NCLH Finance Process Map</b></a></div>
+<div class="brand"><a href="overview.html"><span>Oracle Fusion Cloud</span><b>Alpha Finance Process Map</b></a></div>
 <input type="checkbox" id="navtoggle" class="navtoggle">
 <label class="navbtn" for="navtoggle">Browse all 98 processes</label>
 <div class="navlist">
@@ -101,7 +101,7 @@
 <div class="navp">EPM &middot; Planning, Close &amp; Reporting</div>
 <div class="navl2">Consolidation, Close &amp; Disclosure</div>
 <a class="navi" href="epm-pc-01.html" data-k="epm-pc-01 financial consolidation &amp; close configuration planning, close &amp; reporting consolidation, close &amp; disclosure"><span class="pid">EPM-PC-01</span>Financial Consolidation &amp; Close Configuration</a>
-<a class="navi deep" href="epm-pc-02.html" data-k="epm-pc-02 multi-entity consolidation — ncl, oceania &amp; regent planning, close &amp; reporting consolidation, close &amp; disclosure"><span class="pid">EPM-PC-02</span>Multi-Entity Consolidation — NCL, Oceania &amp; Regent</a>
+<a class="navi deep" href="epm-pc-02.html" data-k="epm-pc-02 multi-entity consolidation — alpha-cruise, alpha-premium &amp; alpha-luxury planning, close &amp; reporting consolidation, close &amp; disclosure"><span class="pid">EPM-PC-02</span>Multi-Entity Consolidation — Alpha Cruise, Alpha Premium &amp; Alpha Luxury</a>
 <a class="navi deep" href="epm-pc-03.html" data-k="epm-pc-03 account reconciliation automation planning, close &amp; reporting consolidation, close &amp; disclosure"><span class="pid">EPM-PC-03</span>Account Reconciliation Automation</a>
 <a class="navi" href="epm-pc-04.html" data-k="epm-pc-04 close task management &amp; certification planning, close &amp; reporting consolidation, close &amp; disclosure"><span class="pid">EPM-PC-04</span>Close Task Management &amp; Certification</a>
 <a class="navi" href="epm-pc-05.html" data-k="epm-pc-05 narrative reporting &amp; disclosure management planning, close &amp; reporting consolidation, close &amp; disclosure"><span class="pid">EPM-PC-05</span>Narrative Reporting &amp; Disclosure Management</a>
@@ -156,7 +156,7 @@
 
 <p class="crumb"><a href="overview.html">Process Map</a> &rsaquo; Design Decisions</p>
 <p class="eyebrow">Design Decisions</p>
-<h1>Cruise Finance Design Decisions Register<span class="hyp" tabindex="0" role="note" aria-label="Hypothesis, pending validation. Hypothesis — recommendations are our position, not NCL&#x27;s decision Recommendations are stated deliberately. A register of open questions with no position is an abdication; a register with positions is a starting point EY can validate or overturn in weeks rather than months." data-tip="Hypothesis — recommendations are our position, not NCL&#x27;s decision Recommendations are stated deliberately. A register of open questions with no position is an abdication; a register with positions is a starting point EY can validate or overturn in weeks rather than months.">!</span></h1>
+<h1>Cruise Finance Design Decisions Register<span class="hyp" tabindex="0" role="note" aria-label="Hypothesis, pending validation. Hypothesis — recommendations are our position, not Alpha Cruise&#x27;s decision Recommendations are stated deliberately. A register of open questions with no position is an abdication; a register with positions is a starting point EY can validate or overturn in weeks rather than months." data-tip="Hypothesis — recommendations are our position, not Alpha Cruise&#x27;s decision Recommendations are stated deliberately. A register of open questions with no position is an abdication; a register with positions is a starting point EY can validate or overturn in weeks rather than months.">!</span></h1>
 <p class="lede">The decisions an Oracle Fusion Finance programme at a cruise line must make, when each must be made, and what it costs to change later.</p>
 
 <div class="stats">
@@ -191,7 +191,7 @@
   <div class="dechead"><span class="did">DD-02</span></div>
   <h3>Single group ledger, or a separate ledger per brand?</h3>
   <p class="why">Ledger structure cannot be changed after transactions post without a re-implementation. It determines close mechanics, statutory reporting capability and how far brand results can diverge in presentation.</p>
-  <div class="opts"><div class="opt"><b>Single primary ledger</b> &mdash; <span>Simplest close, one calendar and accounting method, brand separation via balancing segment. Constrains brand-specific statutory presentation.</span></div><div class="opt"><b>Ledger per brand</b> &mdash; <span>Full flexibility for Norwegian, Oceania and Regent, but triples close effort and complicates consolidation.</span></div><div class="opt"><b>Single ledger plus secondary ledgers</b> &mdash; <span>One operational ledger with secondary ledgers where local GAAP or brand statutory reporting genuinely requires it.</span></div></div>
+  <div class="opts"><div class="opt"><b>Single primary ledger</b> &mdash; <span>Simplest close, one calendar and accounting method, brand separation via balancing segment. Constrains brand-specific statutory presentation.</span></div><div class="opt"><b>Ledger per brand</b> &mdash; <span>Full flexibility for Alpha, Alpha Premium and Alpha Luxury, but triples close effort and complicates consolidation.</span></div><div class="opt"><b>Single ledger plus secondary ledgers</b> &mdash; <span>One operational ledger with secondary ledgers where local GAAP or brand statutory reporting genuinely requires it.</span></div></div>
   <div class="rec">
     <b>Our recommendation</b>
     <div class="rt">Single primary ledger with secondary ledgers where statutory need is proven</div>
@@ -251,11 +251,11 @@
   <div class="dechead"><span class="did">DD-05</span></div>
   <h3>Is passenger ticket revenue recognised at sail, or per diem across the voyage?</h3>
   <p class="why">Under ASC 606 the performance obligation is satisfied as the voyage is delivered. Recognising at sail is simpler but overstates revenue in the sailing month for long itineraries and creates a period-end cliff.</p>
-  <div class="opts"><div class="opt"><b>Point recognition at sail</b> &mdash; <span>Simple, avoids the straddle problem, but is not defensible for Regent and Oceania itineraries running several weeks.</span></div><div class="opt"><b>Per-diem across voyage days</b> &mdash; <span>Faithful to the obligation, requires a recognition schedule and a period-end straddle rule.</span></div></div>
+  <div class="opts"><div class="opt"><b>Point recognition at sail</b> &mdash; <span>Simple, avoids the straddle problem, but is not defensible for Alpha Luxury and Alpha Premium itineraries running several weeks.</span></div><div class="opt"><b>Per-diem across voyage days</b> &mdash; <span>Faithful to the obligation, requires a recognition schedule and a period-end straddle rule.</span></div></div>
   <div class="rec">
     <b>Our recommendation</b>
     <div class="rt">Per diem across voyage days, with an explicit straddle rule per DD-06</div>
-    <p>Brand itinerary lengths differ materially. A single point-recognition policy that works for a 7-night Norwegian sailing is hard to defend on a Regent world cruise. Per diem is the same policy applied consistently across all three brands.</p>
+    <p>Brand itinerary lengths differ materially. A single point-recognition policy that works for a 7-night Alpha sailing is hard to defend on an Alpha Luxury world cruise. Per diem is the same policy applied consistently across all three brands.</p>
   </div>
   <div class="dgrid">
     <div><b>Reversibility</b><span class="rv rv-Hard">Hard</span></div>
@@ -331,10 +331,10 @@
   <div class="dechead"><span class="did">DD-09</span></div>
   <h3>Are port fees and government taxes presented gross or net?</h3>
   <p class="why">Per-passenger port charges are collected from the guest and remitted to authorities. The principal-versus-agent assessment determines whether they inflate reported revenue, and the answer can differ by charge type and jurisdiction.</p>
-  <div class="opts"><div class="opt"><b>Gross — revenue and cost</b> &mdash; <span>Higher reported revenue; requires NCLH to be principal for the service, which is arguable for some charges and not others.</span></div><div class="opt"><b>Net — pass-through liability</b> &mdash; <span>Cleaner economics and a more conservative revenue position, but reduces headline revenue against peers who present gross.</span></div><div class="opt"><b>Mixed by charge type</b> &mdash; <span>Most technically faithful, hardest to apply consistently across hundreds of ports.</span></div></div>
+  <div class="opts"><div class="opt"><b>Gross — revenue and cost</b> &mdash; <span>Higher reported revenue; requires Alpha to be principal for the service, which is arguable for some charges and not others.</span></div><div class="opt"><b>Net — pass-through liability</b> &mdash; <span>Cleaner economics and a more conservative revenue position, but reduces headline revenue against peers who present gross.</span></div><div class="opt"><b>Mixed by charge type</b> &mdash; <span>Most technically faithful, hardest to apply consistently across hundreds of ports.</span></div></div>
   <div class="rec">
     <b>Our recommendation</b>
-    <div class="rt">Net for genuine pass-through government charges; gross only where NCLH controls the service</div>
+    <div class="rt">Net for genuine pass-through government charges; gross only where Alpha controls the service</div>
     <p>The assessment should follow control, not comparability optics. But a mixed answer must be documented per charge type at design time — deciding case by case at the port level guarantees inconsistency and an audit finding.</p>
   </div>
   <div class="dgrid">
@@ -371,7 +371,7 @@
   <div class="dechead"><span class="did">DD-11</span></div>
   <h3>Are onboard concessions presented gross or net, and how is that determined per contract?</h3>
   <p class="why">Spa, retail, photography and some dining are frequently operated by concessionaires under differing revenue-share terms. Treatment varies by contract and materially affects reported onboard revenue.</p>
-  <div class="opts"><div class="opt"><b>Gross with concession cost</b> &mdash; <span>Higher reported onboard revenue; requires NCLH to control the service.</span></div><div class="opt"><b>Net commission only</b> &mdash; <span>Reflects an agency relationship; lower reported revenue.</span></div><div class="opt"><b>Per contract assessment</b> &mdash; <span>Technically correct, requires a documented assessment for every concession agreement.</span></div></div>
+  <div class="opts"><div class="opt"><b>Gross with concession cost</b> &mdash; <span>Higher reported onboard revenue; requires Alpha to control the service.</span></div><div class="opt"><b>Net commission only</b> &mdash; <span>Reflects an agency relationship; lower reported revenue.</span></div><div class="opt"><b>Per contract assessment</b> &mdash; <span>Technically correct, requires a documented assessment for every concession agreement.</span></div></div>
   <div class="rec">
     <b>Our recommendation</b>
     <div class="rt">Per contract assessment, documented once at design and re-tested at each contract renewal</div>
@@ -590,7 +590,7 @@
 <div class="dec">
   <div class="dechead"><span class="did">DD-22</span></div>
   <h3>Is Concur retained, or replaced with Fusion Expenses?</h3>
-  <p class="why">NCLH has used Concur since 2017. Retaining means building and owning an integration; replacing means change management across the whole employee base plus crew travel, during an already large programme.</p>
+  <p class="why">Alpha has used Concur since 2017. Retaining means building and owning an integration; replacing means change management across the whole employee base plus crew travel, during an already large programme.</p>
   <div class="opts"><div class="opt"><b>Retain Concur</b> &mdash; <span>Preserves the existing investment and user familiarity; requires master data sync and expense posting integration.</span></div><div class="opt"><b>Replace with Fusion Expenses</b> &mdash; <span>One fewer system and licence, native integration; adds significant change scope to the programme.</span></div></div>
   <div class="rec">
     <b>Our recommendation</b>
@@ -610,7 +610,7 @@
 <div class="dec">
   <div class="dechead"><span class="did">DD-26</span></div>
   <h3>Does crew payroll stay in PeopleSoft HCM, and how is it attributed to vessels?</h3>
-  <p class="why">NCLH remains on PeopleSoft HCM. Payroll is a large expense line, and crew rotate between vessels mid-period, so attribution must follow the assignment rather than the contract or the vessel-level cost picture is wrong.</p>
+  <p class="why">Alpha remains on PeopleSoft HCM. Payroll is a large expense line, and crew rotate between vessels mid-period, so attribution must follow the assignment rather than the contract or the vessel-level cost picture is wrong.</p>
   <div class="opts"><div class="opt"><b>PeopleSoft HCM retained, interfaced to Fusion GL</b> &mdash; <span>Matches the stated Finance-only scope; requires a payroll-to-GL interface rebuilt against the new COA.</span></div><div class="opt"><b>Fusion HCM Payroll in scope</b> &mdash; <span>Single vendor and native posting; expands a Finance programme into HCM with very different change and compliance load.</span></div></div>
   <div class="rec">
     <b>Our recommendation</b>
@@ -688,11 +688,11 @@
   </div>
 </div></section>
 <footer class="disclaim">
-<p><b>Independent reference model.</b> Prepared for proposal purposes. Not affiliated with,
-endorsed by, or derived from confidential information of Norwegian Cruise Line Holdings Ltd.
+<p><b>Independent reference model.</b> Illustrative reference. Not affiliated with,
+endorsed by, or derived from confidential information of any company.
 Every process, verdict and recommendation on this site is a hypothesis built from publicly
 available information and cruise-industry practice, and is intended to be validated or
-corrected &mdash; it does not represent NCLH&rsquo;s actual processes, systems or decisions.
+corrected &mdash; it does not represent Alpha&rsquo;s actual processes, systems or decisions.
 Oracle, Fusion, PeopleSoft and related marks are the property of Oracle Corporation.</p>
 </footer>
 </main></div>

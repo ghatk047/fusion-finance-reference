@@ -1,12 +1,12 @@
 # Fusion Finance Reference
 
-A static reference site that maps a cruise-line finance function onto **Oracle Fusion Cloud** (Financials, Procurement, Project Management, EPM, Risk Management and integration). It documents **98 finance processes** with **815 L4 steps**, a fit-gap position for each process, and a **Design Decisions Register** of **26** decisions that a cruise Fusion programme has to make. The site is titled "NCLH Finance Process Map" / "NCLH - Fusion Finance Model General Arrangement"; the GitHub description calls it a "Finance process reference model - working draft".
+A static reference site that maps a cruise-line finance function onto **Oracle Fusion Cloud** (Financials, Procurement, Project Management, EPM, Risk Management and integration). It documents **98 finance processes** with **815 L4 steps**, a fit-gap position for each process, and a **Design Decisions Register** of **26** decisions that a cruise Fusion programme has to make. The site is titled "Alpha Finance Process Map" / "Alpha - Fusion Finance Model General Arrangement"; the GitHub description calls it a "Finance process reference model - working draft".
 
 **Live site:** https://ghatk047.github.io/fusion-finance-reference/ (GitHub Pages, branch `main`, folder `/`)
 
 It is meant for finance transformation consultants, solution architects and proposal teams who need a structured starting point for scoping a cruise-industry Oracle Fusion Finance implementation, and a list of the design questions to settle early.
 
-> **Disclaimer.** This is an independent reference model prepared for proposal purposes. It is **not affiliated with, endorsed by, or derived from confidential information of Norwegian Cruise Line Holdings Ltd.** Every process, verdict and recommendation is a hypothesis built from publicly available information and cruise-industry practice; it is meant to be validated or corrected and does not represent NCLH's actual processes, systems or decisions. Oracle, Fusion, PeopleSoft and related marks belong to Oracle Corporation.
+> **Disclaimer.** This is an independent reference model prepared for proposal purposes. It is **not affiliated with, endorsed by, or derived from confidential information of any company.** Every process, verdict and recommendation is a hypothesis built from publicly available information and cruise-industry practice; it is meant to be validated or corrected and does not represent Alpha's actual processes, systems or decisions. Oracle, Fusion, PeopleSoft and related marks belong to Oracle Corporation.
 
 > **Indexing.** The site carries `<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">` on every HTML page and a `robots.txt` with `Disallow: /`, so search engines are asked not to index it. The repository itself is public, so anyone can still read the files.
 
